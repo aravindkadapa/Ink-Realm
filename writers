@@ -1,0 +1,5 @@
+{
+  "email": "writer@example.com",
+  "bio": "I write fantasy and sci-fi.",
+  "submittedNovels": ["novelId1"]
+}

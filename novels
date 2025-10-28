@@ -1,0 +1,8 @@
+{
+  "title": "Chronicles of the Emberborn",
+  "author": "A. K. Varan",
+  "genre": "Fantasy",
+  "chapters": ["Chapter 1 text", "Chapter 2 text", "..."],
+  "premium": true,
+  "createdAt": "timestamp"
+}

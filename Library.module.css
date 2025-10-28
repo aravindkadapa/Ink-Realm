@@ -1,0 +1,80 @@
+.library {
+  padding: 2rem;
+  max-width: 1200px;
+  margin: auto;
+}
+
+.library h1 {
+  font-size: 2.5rem;
+  margin-bottom: 0.5rem;
+}
+
+.library p {
+  font-size: 1.2rem;
+  color: #666;
+  margin-bottom: 2rem;
+}
+
+.genreFilter {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+  margin-bottom: 2rem;
+}
+
+.genreFilter button {
+  padding: 0.5rem 1rem;
+  border: none;
+  background-color: #eee;
+  cursor: pointer;
+  border-radius: 5px;
+  transition: background-color 0.3s;
+}
+
+.genreFilter button:hover {
+  background-color: #ddd;
+}
+
+.genreFilter .active {
+  background-color: #222;
+  color: white;
+}
+
+.novelGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+  gap: 2rem;
+}
+
+.novelCard {
+  background-color: #f9f9f9;
+  padding: 1rem;
+  border-radius: 8px;
+  text-align: center;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+.novelCard img {
+  width: 100%;
+  height: auto;
+  border-radius: 4px;
+}
+
+.novelCard h3 {
+  margin: 0.5rem 0 0.2rem;
+  font-size: 1.1rem;
+}
+
+.novelCard p {
+  font-size: 0.9rem;
+  color: #555;
+}
+
+.genreTag {
+  display: inline-block;
+  margin-top: 0.5rem;
+  padding: 0.2rem 0.5rem;
+  background-color: #e0e0e0;
+  border-radius: 4px;
+  font-size: 0.8rem;
+}

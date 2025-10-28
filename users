@@ -1,0 +1,5 @@
+{
+  "email": "reader@example.com",
+  "role": "reader",
+  "subscriptions": ["novelId1", "novelId2"]
+}
